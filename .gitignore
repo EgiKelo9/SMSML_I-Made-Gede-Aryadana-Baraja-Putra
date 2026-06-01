@@ -1,0 +1,16 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*/mlruns/
+*/model_artifact/
+Eksperimen_SML_I-Made-Gede-Aryadana-Baraja-Putra/
+Workflow-CI/
+*.log
+*.jpg
+*.png
+*.jpeg
